@@ -19,6 +19,10 @@ repositories {
 
 extra["springAiVersion"] = "2.1.0"
 
+tasks.named<org.springframework.boot.gradle.tasks.run.BootRun>("bootRun") {
+	mainClass.set("dev.egovorushkin.spring_ai_playbook.SpringAiPlaybookApplication")
+}
+
 dependencies {
 	implementation("org.springframework.boot:spring-boot-starter-validation")
 	implementation("org.springframework.boot:spring-boot-starter-webmvc")
